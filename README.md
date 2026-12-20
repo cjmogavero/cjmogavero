@@ -1,26 +1,17 @@
 # Charles Mogavero
 
-I study business at the University at Buffalo. I’m interested in accounting, consulting, and helping other students try AI on problems they already care about.
+I’m a business student at the University at Buffalo and a member of the AI in Business Club. I’m interested in accounting and consulting, especially how to check whether an AI recommendation holds up when the numbers change.
 
-One question I like to start with is **“What would make this answer wrong?”** Take a landscaping bid. A supplier can have the lowest price per tree and still cost more once you factor in delivery.
+### [Landscape Bid Estimator](https://cjmogavero.github.io/landscape-bid-estimator/)
 
-### Try it with an AI tool
+I wanted to know when a cheaper price per tree actually saves money. I chose the costs to compare and used AI to help build a calculator that accounts for delivery, overhead, and profit margin. Change the sample order from 20 to 40 trees and the winning supplier switches.
 
-> I need 20 trees. Nursery A charges $42 per tree plus $180 delivery. Nursery B charges $48 per tree, delivery included. Which quote is cheaper, and at what quantity do they break even? Show your math.
+[Try the calculator](https://cjmogavero.github.io/landscape-bid-estimator/) · [View the code and calculations](https://github.com/cjmogavero/landscape-bid-estimator)
 
-<details>
-<summary>Check the answer</summary>
+### [L’Ère du Verseau](https://reliable-designers-916768.framer.app/)
 
-B saves **$60** on 20 trees ($960 versus $1,020). A saves $6 per tree before delivery, so it takes 30 trees to cover the $180 fee. At 30 trees, both quotes come to $1,440.
+I designed and maintain the website for an art and writing collective. I used ChatGPT to explore logo concepts and built the site in Framer, giving readers a way to browse by medium or start with the monthly exhibit.
 
-Try removing the delivery fee from the prompt and saying it’s unknown. A good answer should tell you that the fee needs to be below $120 for A to win on 20 trees.
+---
 
-</details>
-
-### Selected work
-
-- **[L’Ère du Verseau](https://reliable-designers-916768.framer.app/)** · I designed the site and visual identity for an art and writing collective using Framer and ChatGPT. [Design notes](https://github.com/cjmogavero/l-ere-du-verseau)
-- **[Landscape Bid Estimator](https://github.com/cjmogavero/landscape-bid-estimator)** · I mapped out which costs to include in a bid and how to flag missing prices before comparing quotes. The repository documents the prototype.
-- **[Project & Learning Dashboard](https://github.com/cjmogavero/project-learning-dashboard)** · I guided development with Codex and tested the prototype on my iPhone, where I caught a display issue that desktop testing missed. The repository covers the design and testing process.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/charles-mogavero07)
+[Connect on LinkedIn](https://www.linkedin.com/in/charles-mogavero07) · Buffalo, NY

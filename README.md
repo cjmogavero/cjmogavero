@@ -1,6 +1,6 @@
 # Charles Mogavero
 
-I study business at the University at Buffalo and participate in [Artificial Intelligence in Business](https://buffalo.campuslabs.com/engage/organization/aib). I’m interested in accounting and consulting, and I like helping other students figure out when to trust an AI recommendation.
+I study business at the University at Buffalo and participate in [Artificial Intelligence in Business](https://buffalo.campuslabs.com/engage/organization/aib). I’m interested in accounting and consulting, and I love solving probelms.
 
 ### [Campus Feedback Lab](https://cjmogavero.github.io/campus-feedback-lab/)
 
